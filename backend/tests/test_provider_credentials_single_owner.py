@@ -242,6 +242,7 @@ ENV_KEY_READERS = [
     ("serply", "SERPLY_API_KEY", lambda tools: tools._get_api_key("web_search")),
     ("sofya", "SOFYA_API_KEY", lambda tools: tools._get_api_key("web_search")),
     ("specstream", "SPECSTREAM_API_KEY", lambda tools: tools._get_api_key("web_search")),
+    ("automatio", "AUTOMATIO_API_KEY", lambda tools: tools._get_api_key("web_search")),
     ("tencent_wsa", "TENCENTCLOUD_WSA_APIKEY", lambda tools: tools._get_api_key("web_search", extras={"api_key": TEMPLATE_CONFIG_VALUE})),
     ("unbrowse", "UNBROWSE_API_KEY", lambda tools: tools._get_api_key("web_fetch")),
     ("youcom", "YDC_API_KEY", lambda tools: tools._resolve_tool_settings("web_search")[0]),

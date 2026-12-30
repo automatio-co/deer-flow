@@ -26,6 +26,7 @@ from pathlib import Path
 
 import pytest
 
+from deerflow.community.automatio import tools as automatio_tools
 from deerflow.community.ddg_search import tools as ddg_search_tools
 from deerflow.community.fastcrw import tools as fastcrw_tools
 from deerflow.community.firecrawl import tools as firecrawl_tools
@@ -51,6 +52,7 @@ SHARED_OWNER_PROVIDERS = {
     "firecrawl": ("Firecrawl", firecrawl_tools),
     "youcom": ("You.com", youcom_tools),
     "specstream": ("SpecStream", specstream_tools),
+    "automatio": ("Automatio", automatio_tools),
 }
 
 # Providers that still normalize locally, including Exa's generic helper and

@@ -53,6 +53,7 @@ URL_USERINFO_ERROR = "base_url must not contain username or password information
 ENV_TEMPLATE_PLACEHOLDERS = frozenset(
     {
         "your-anthropic-auth-token",
+        "your-automatio-api-key",
         "your-boxd-api-key",
         "your-byteplus-access-key-id",
         "your-byteplus-agentplan-api-key",
